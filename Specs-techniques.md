@@ -1,7 +1,7 @@
 
 __Console.log(), Console.warn(), Console.error(), Console.info()__
 
-stocke les logs dans le local storage
+stocke les logs dans le local storage sous la clef "cordova-dev-tools.console"
 
 __Console.getContent() : array__
 
