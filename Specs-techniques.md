@@ -1,0 +1,11 @@
+
+__Console.getContent() : array__
+
+retourne le contenu de la console sous forme de tableau
+
+__Console.setMaxSize(Number)__
+
+fixe le nombre maximum de message stockées dans le storage
+par défaut : 20
+
+
