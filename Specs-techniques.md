@@ -1,4 +1,8 @@
 
+__Console.log(), Console.warn(), Console.error(), Console.info()__
+
+stocke les logs dans le local storage
+
 __Console.getContent() : array__
 
 retourne le contenu de la console sous forme de tableau
